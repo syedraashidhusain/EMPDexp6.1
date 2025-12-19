@@ -45,8 +45,8 @@
 
 ## Output:
 
-### Name:
-### Register Number:
+### Name:SYED RAASHID HUSAIN.M
+### Register Number:25009038
 
 ## Result: 
 ### Thus the simulation on the Preprocessing in additive manufacturing is completed.
